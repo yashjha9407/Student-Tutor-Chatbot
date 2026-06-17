@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Subject Study Tutor</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top-bar">
+      <div class="brand">
+        <span class="logo">AI</span>
+        <div>
+          <h1>Study Tutor</h1>
+          <p id="statusText">Ask any question or attach study notes</p>
+        </div>
+      </div>
+      <button id="quizBtn" class="secondary">Quiz</button>
+    </header>
+
+    <section id="messages" class="messages">
+      <div class="empty-state">
+        <h2>What do you want to study?</h2>
+        <p>Ask a question from any subject. You can also attach PDF, image, or text notes for RAG based answers.</p>
+      </div>
+    </section>
+
+    <form id="chatForm" class="chat-form">
+      <button id="attachBtn" class="icon-button" type="button" title="Attach notes file">+</button>
+      <input id="fileInput" type="file" accept=".txt,.md,.csv,.pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png" hidden>
+      <input id="questionInput" type="text" placeholder="Ask a question...">
+      <button type="submit">Ask</button>
+    </form>
+  </main>
+
+  <script src="/script.js"></script>
+</body>
+</html>

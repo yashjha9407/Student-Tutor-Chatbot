@@ -1,0 +1,17 @@
+{
+  "name": "all-subject-rag-study-tutor",
+  "version": "1.0.0",
+  "description": "A beginner-friendly RAG based all-subject study tutor chatbot.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "rag",
+    "chatbot",
+    "study-tutor",
+    "dsa"
+  ],
+  "author": "",
+  "license": "MIT"
+}
